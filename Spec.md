@@ -48,16 +48,16 @@ Le ventilation est actionné si la température est supérieure à la températu
           - la carte Arduino pour recevoir les informations de température et humidité
           - la base de donnée pour historiser les données de capteurs
 
-   . Mise en place d'une base de donnée H2 pour stocker les données de température et d'humidité. (on stock à la fois les données courantes et l'historique)
-   . Mise en place d'une client Web (utilisation d'une API RESTFul en java, avec SpringBoot)
+   - Mise en place d'une base de donnée H2 pour stocker les données de température et d'humidité. (on stock à la fois les données courantes et l'historique)
+   - Mise en place d'une client Web (utilisation d'une API RESTFul en java, avec SpringBoot)
      pages web HTML utilisent AngularJS.
      Le client web interroge le webservice
 
-   . Mise en place d'un module de reconnaissance volcale programmé en python et utilisant tensorflow. Ce module sollicite le webservice pour envoyer les commandes de modification de la température/humidité idéale.
+   - Mise en place d'un module de reconnaissance volcale programmé en python et utilisant tensorflow. Ce module sollicite le webservice pour envoyer les commandes de modification de la température/humidité idéale.
 
 
 
-![](C:\Users\affad\Downloads\architecture.gif)
+![](C:/Users/affad/Downloads/architecture.gif)
 **Description de l'intelligence ajoutée** :
 
 
