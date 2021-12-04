@@ -3,7 +3,7 @@ Projet WoT M2 IA 2020</a>
 
 
 <p>
-<a href="https://forge.univ-lyon1.fr/p2007698/smartenv/-/wikis/Spec"> Spécification du projet</a>
+<a href="https://github.com/Affadine/ia_monitoring_temperature_humidity/wiki/Spec"> Spécification du projet</a>
 
 
 <p>
