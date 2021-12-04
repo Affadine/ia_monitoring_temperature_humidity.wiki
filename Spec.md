@@ -56,8 +56,8 @@ Le ventilation est actionné si la température est supérieure à la températu
    - Mise en place d'un module de reconnaissance volcale programmé en python et utilisant tensorflow. Ce module sollicite le webservice pour envoyer les commandes de modification de la température/humidité idéale.
 
 
+![](https://drive.google.com/drive/u/0/my-drive/architecture.gif)
 
-![](C:/Users/affad/Downloads/architecture.gif)
 **Description de l'intelligence ajoutée** :
 
 
