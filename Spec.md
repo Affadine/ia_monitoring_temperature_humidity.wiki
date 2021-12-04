@@ -12,8 +12,6 @@ On historie les informations de température/humidité collectées ainsi que les
 
 **Membres du groupe** : 
 
--  Seyedeh Niloufar ANSARI
--  Louis LEFEVRE
 -  Abdoulaye-Affadine HAMAT
 -  Philippe GLASS
 
