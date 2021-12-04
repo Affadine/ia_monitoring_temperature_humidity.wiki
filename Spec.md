@@ -1,0 +1,16 @@
+<a href="https://perso.liris.cnrs.fr/lionel.medini/wiki/doku.php?id=projets_wot_m2ia_2020&do=export_revealjs#/">
+Projet WoT M2 IA 2020</a>
+
+
+<p>
+<a href="https://forge.univ-lyon1.fr/p2007698/smartenv/-/wikis/Spec"> Spécification du projet</a>
+
+
+<p>
+
+
+<a href="https://forge.univ-lyon1.fr/p2007698/smartenv/-/wikis/guide_technique">Guide technique</a>
+
+<p>
+<a href="https://forge.univ-lyon1.fr/p2007698/smartenv/-/wikis/Répartition-des-tâches"> Répartions des tâches</a>
+
