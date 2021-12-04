@@ -1,4 +1,4 @@
-![](C:\Users\affad\Downloads\architecture.gif)**Application de suivi de température et humidité** :
+**Application de suivi de température et humidité** :
 
 Cette application a pour but de suivre en temps réel la température et l'humidité ambiante et de les ajuster en fonction des besoins de l'utilisateur.
 
@@ -57,7 +57,7 @@ Le ventilation est actionné si la température est supérieure à la températu
 
 
 
-![architecture](uploads/03be3cca2f3b62df435e8414237efcec/architecture.gif)
+![](C:\Users\affad\Downloads\architecture.gif)
 
 **Description de l'intelligence ajoutée** :
 
