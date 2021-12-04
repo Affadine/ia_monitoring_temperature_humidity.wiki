@@ -57,7 +57,7 @@ Le ventilation est actionné si la température est supérieure à la températu
 
 
 
-![architecture](uploads/C:\Users\affad\Downloads/architecture.gif)
+![architecture](C:\Users\affad\Downloads/architecture.gif)
 
 **Description de l'intelligence ajoutée** :
 
